@@ -5,7 +5,7 @@ interface ApiConfig {
   headers: Record<string, string>;
 }
 
-interface ApiResponse<T> {
+interface ApiRe sponse<T> {
   data: T | null;
   error: string | null;
   status: number;
